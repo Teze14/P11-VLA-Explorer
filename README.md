@@ -63,19 +63,6 @@ The weighted target can fall between objects. A target-absent command still rece
 | `evaluation/` | Actual local inference measurements and QA evidence |
 | `notebooks/` | Optional genuine-VLA integration exercise; execution status stated inside |
 
-## Repository
-
-Source code: https://github.com/Teze14/P11-VLA-Explorer (branch `main`).
-
-```text
-git clone https://github.com/Teze14/P11-VLA-Explorer.git
-cd P11-VLA-Explorer
-python download_models.py
-python serve.py
-```
-
-Model weights are downloaded separately and excluded from Git. The repository is public, so course staff can access the source without an invitation.
-
 ## Sources and credits
 
 CLIP: Radford et al. (2021), https://arxiv.org/abs/2103.00020. ONNX export: https://huggingface.co/Xenova/clip-vit-base-patch32. OpenVLA: https://openvla.github.io/. SmolVLA: https://huggingface.co/lerobot/smolvla_base. Teaching design informed by the professor's six sample papers; see `docs/SAMPLE_PAPER_NOTES.md`.
